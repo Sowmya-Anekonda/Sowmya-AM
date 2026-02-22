@@ -3,7 +3,7 @@
 
 <img align="right" alt="coding" width="400" src="https://miro.medium.com/max/1400/1*qdAW1TjCN57h1lbuuzvchg.gif">
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=amsowmya&label=Profile%20views&color=0e75b6&style=flat" alt="amsowmya" /> </p>
+<p align="left"> <img src="https://komarev.com/ghpvc/?username=Sowmya-Anekonda&label=Profile%20views&color=0e75b6&style=flat" alt="Sowmya AM" /> </p>
 
 - 🔭 I have technical experience and interest in: **Deep Learning, Machine Learning, Computer vision, Natural Language Processing, Generative AI**
 
